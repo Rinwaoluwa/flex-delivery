@@ -1,0 +1,135 @@
+export interface MarketplaceItem {
+  id: number;
+  adId: number;
+  sellerName: string;
+  askingPrice: string;
+  location: string;
+  sellingMode: string;
+  adTitle: string;
+  creationDate: string;
+  status: 'Pending' | 'Active' | 'Sold';
+}
+
+export const MARKETPLACE_DATA: MarketplaceItem[] = [
+  {
+    id: 1,
+    adId: 3,
+    sellerName: 'sdvfa vfv ydfigwe',
+    askingPrice: '1000',
+    location: 'Egbeda',
+    sellingMode: 'P. Protection, D. Contact',
+    adTitle: 'Used Iphone 12',
+    creationDate: '2025-10-12',
+    status: 'Pending',
+  },
+  {
+    id: 2,
+    adId: 556,
+    sellerName: 'asdv sf',
+    askingPrice: '1000',
+    location: 'Egbeda',
+    sellingMode: 'P. Protection, D. Contact',
+    adTitle: 'New Fan Bosch',
+    creationDate: '2025-10-12',
+    status: 'Pending',
+  },
+  {
+    id: 3,
+    adId: 88,
+    sellerName: 'Jude ehstnzhd',
+    askingPrice: '1000',
+    location: 'Egbeda',
+    sellingMode: 'Payment Protection',
+    adTitle: 'Fairly Used phone',
+    creationDate: '2025-10-12',
+    status: 'Pending',
+  },
+  {
+    id: 4,
+    adId: 89,
+    sellerName: 'v svs cv',
+    askingPrice: '1000',
+    location: 'Egbeda',
+    sellingMode: 'P. Protection, D. Contact',
+    adTitle: 'Car Tyres',
+    creationDate: '2025-10-12',
+    status: 'Active',
+  },
+  {
+    id: 5,
+    adId: 8,
+    sellerName: 'v svs cv',
+    askingPrice: '1000',
+    location: 'Egbeda',
+    sellingMode: 'Direct Contact',
+    adTitle: 'Children\'s Cloth',
+    creationDate: '2025-10-12',
+    status: 'Sold',
+  },
+  {
+    id: 6,
+    adId: 9,
+    sellerName: 'reahbrg',
+    askingPrice: '1000',
+    location: 'Egbeda',
+    sellingMode: 'P. Protection, D. Contact',
+    adTitle: 'Used Curtains',
+    creationDate: '2025-10-12',
+    status: 'Pending',
+  },
+  {
+    id: 7,
+    adId: 97,
+    sellerName: 'estdgn h',
+    askingPrice: '1000',
+    location: 'Egbeda',
+    sellingMode: 'Payment Protection',
+    adTitle: 'Used Fridge',
+    creationDate: '2025-10-12',
+    status: 'Pending',
+  },
+  {
+    id: 8,
+    adId: 4,
+    sellerName: 'stghgfj',
+    askingPrice: '1000',
+    location: 'Egbeda',
+    sellingMode: 'Payment Protection',
+    adTitle: 'New Freezer',
+    creationDate: '2025-10-12',
+    status: 'Active',
+  },
+  {
+    id: 9,
+    adId: 76,
+    sellerName: 'srtgfx',
+    askingPrice: '1000',
+    location: 'Egbeda',
+    sellingMode: 'Payment Protection',
+    adTitle: 'New Iphone XR',
+    creationDate: '2025-10-12',
+    status: 'Pending',
+  },
+  {
+    id: 10,
+    adId: 78,
+    sellerName: 'sdtbrgf',
+    askingPrice: '1000',
+    location: 'Egbeda',
+    sellingMode: 'Direct Contact',
+    adTitle: 'New Watch',
+    creationDate: '2025-10-12',
+    status: 'Active',
+  },
+  ...Array.from({ length: 90 }, (_, i) => ({
+    id: 11 + i,
+    adId: 100 + i,
+    sellerName: `Seller ${i + 11}`,
+    askingPrice: `${(Math.random() * 500000).toFixed(0)}`,
+    location: ['Egbeda', 'Lagos', 'Ikeja', 'Lekki', 'Victoria Island', 'Surulere'][Math.floor(Math.random() * 6)],
+    sellingMode: ['P. Protection, D. Contact', 'Payment Protection', 'Direct Contact', 'P. Protection'][Math.floor(Math.random() * 4)],
+    adTitle: ['Iphone 15 Pro', 'Samsung Galaxy', 'Dell Laptop', 'Sony Headphones', 'Apple Watch', 'Furniture Set', 'Gaming Console', 'Camera Equipment', 'Smart TV', 'Air Conditioner', 'Used Iphone 12', 'New Samsung Galaxy S10'][Math.floor(Math.random() * 12)],
+    creationDate: `2025-10-${String(Math.floor(Math.random() * 28) + 1).padStart(2, '0')}`,
+    status: ['Pending', 'Active', 'Sold'][Math.floor(Math.random() * 3)] as 'Pending' | 'Active' | 'Sold',
+  }))
+];
